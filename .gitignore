@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 env.d.ts
 
 # parcel-bundler cache (https://parceljs.org/)
@@ -104,4 +102,8 @@ dist
 # TernJS port file
 .tern-port
 
-.vscode
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
